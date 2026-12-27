@@ -11,8 +11,7 @@ I have basic knowledge of Java, HTML and CSS, and I'm continuously developing my
 - Java (Basic)
 - HTML
 - CSS
-- Microsoft Office
-
+  
 ### 🎯 Currently Goals
 - Improve my programming skills.
 - Build practical software development projects.
